@@ -10,14 +10,22 @@
     font-family: "M_PLUS_Rounded";
     src: url("../fonts/M_PLUS_Rounded_1c/MPLUSRounded1c-Regular.ttf") format("truetype");
 }
-@media (prefers-color-scheme: dark) {
-    :root {
-        --bg: #121212;
-        --text: #e6e6e6;
-        --bar: rgb(30,80,110);
-        --footer: rgb(10,20,26);
-        --border: rgba(200,200,200,0.4)
-    }
+:root {
+    --bg: white;
+    --text: black;
+    --bar: rgb(102,204,255);
+    --footer: rgb(22,44,55);
+    --border: rgba(150,150,150,0.6);
+}
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+.topbar { background: var(--bar); }
+.footer { background: var(--footer); }
+.body {
+    border-left: 2px dashed var(--border);
+    border-right: 2px dashed var(--border);
 }
 .topbar {
     position: fixed;
