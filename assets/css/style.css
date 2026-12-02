@@ -10,6 +10,15 @@
     font-family: "M_PLUS_Rounded";
     src: url("../fonts/M_PLUS_Rounded_1c/MPLUSRounded1c-Regular.ttf") format("truetype");
 }
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #121212;
+        --text: #e6e6e6;
+        --bar: rgb(30,80,110);
+        --footer: rgb(10,20,26);
+        --border: rgba(200,200,200,0.4)
+    }
+}
 .topbar {
     position: fixed;
     top: 0; left:0;
@@ -117,9 +126,9 @@ body {
 p {
     overflow-wrap: anywhere;
 }
-.writer {
+.ascii{
     font-size: 0.5rem;
-    color : rgba(100,100,100,0.6)
+    text-align: center;
 }
 a.topbar_title {
     text-decoration: none;
