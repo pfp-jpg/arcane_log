@@ -10,15 +10,6 @@
     font-family: "M_PLUS_Rounded";
     src: url("../fonts/M_PLUS_Rounded_1c/MPLUSRounded1c-Regular.ttf") format("truetype");
 }
-@media (prefers-color-scheme: dark) {
-    :root {
-        --bg: #121212;
-        --text: #e6e6e6;
-        --bar: rgb(30,80,110);
-        --footer: rgb(10,20,26);
-        --border: rgba(200,200,200,0.4);
-    }
-}
 .topbar {
     position: fixed;
     top: 0; left:0;
@@ -132,4 +123,13 @@ p {
 }
 a.topbar_title {
     text-decoration: none;
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #121212;
+        --text: #e6e6e6;
+        --bar: rgb(30,80,110);
+        --footer: rgb(10,20,26);
+        --border: rgba(200,200,200,0.4);
+    }
 }
